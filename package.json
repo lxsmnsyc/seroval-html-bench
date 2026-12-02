@@ -1,0 +1,22 @@
+{
+  "name": "seroval-html-bench",
+  "private": true,
+  "type": "module",
+  "description": "Benchmarks seroval's modes for embedding data in HTML and reading it in the browser.",
+  "scripts": {
+    "bench": "node bench/run.js",
+    "bench:server": "node bench/run.js --only server",
+    "bench:browser": "node bench/run.js --only browser"
+  },
+  "dependencies": {
+    "seroval": "1.8.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.14.0"
+}
